@@ -1,0 +1,4 @@
+root:x:0:0:root:/root:/bin/bash
+hacker:x:1001:1001::/home/hacker:/bin/bash
+brake
+brakeS
